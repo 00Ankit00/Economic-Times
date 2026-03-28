@@ -1,0 +1,49 @@
+# Dependencies
+node_modules/
+package-lock.json
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Build outputs
+dist/
+build/
+*.exe
+*.dll
+
+# Logs
+*.log
+*_utf8.log
+error.log
+dev_error.log
+ts_error.log
+ts_errors.txt
+build.log
+build2.log
+
+# Temporary/Results files
+api-results.json
+mock-results.json
+recovery-results.json
+sse-results.json
+resp.json
+err.html
+test-results.txt
+test-results-utf8.txt
+test-run*.txt
+test-run*-utf8.txt
+
+# Stitch internal files
+.stitch/
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
